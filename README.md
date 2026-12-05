@@ -18,7 +18,7 @@ I've spent my career figuring out why things don't work. I started in automotive
 - 🔧 Hands-on background: solar installation & inspection, electrical troubleshooting, automotive diagnostics
 - 🗣️ Bilingual: **English / Spanish**
 - 💻 Self-taught in JavaScript, Git and Playwright automated testing
-- 📄 [View my resume](Luis_Betancourt_Resume.pdf)
+- 📄 [View my resume](Luis_Betancourt_IT_Support.pdf)
 - 🌐 [Check out my portfolio](https://luis-betancourt.netlify.app)
 ---
  
