@@ -4,7 +4,7 @@
   &nbsp;
   <a href="https://www.linkedin.com/in/luis-betancourt-8a216315b/"><img src="https://img.shields.io/badge/LINKED--IN-Connect-blue?style=for-the-badge&logo=linkedin"/></a>
   &nbsp;
-  <a href="https://github.com/Luis-Betancourt93/Luis-Betancourt93/blob/main/Luis_Betancourt_Resume.pdf"><img src="https://img.shields.io/badge/RESUME-View-green?style=for-the-badge&logo=adobeacrobatreader"/></a>
+  <a href="https://github.com/Luis-Betancourt93/Luis-Betancourt93/blob/main/Luis_Betancourt_IT_Support.pdf"><img src="https://img.shields.io/badge/RESUME-View-green?style=for-the-badge&logo=adobeacrobatreader"/></a>
 </p>
  
 ## 👋 Hello, I'm Luis!
