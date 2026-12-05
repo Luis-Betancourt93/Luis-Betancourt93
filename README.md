@@ -63,7 +63,7 @@ I've spent my career figuring out why things don't work. I started in automotive
       <h3 align="center">On The Grid</h3>
       <br />
       <a href="https://onthegrid.netlify.app/login" target="_blank">
-        <img width="480" height="270" alt="gif" src="https://github.com/user-attachments/assets/50a13f38-3740-4800-a86c-7fa4a2ad9e8f" />
+        <img width="480" height="270" alt="gif (1)" src="https://github.com/user-attachments/assets/0d112dd7-3a23-4364-a96e-6b5eb5036e97" />
       </a>
       <br />
       <p align="center">
