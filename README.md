@@ -4,7 +4,7 @@
   &nbsp;
   <a href="https://www.linkedin.com/in/luis-betancourt-8a216315b/"><img src="https://img.shields.io/badge/LINKED--IN-Connect-blue?style=for-the-badge&logo=linkedin"/></a>
   &nbsp;
-  <a href="https://github.com/Luis-Betancourt93/Luis-Betancourt93/blob/main/Luis_Betancourt_IT_Support.pdf"><img src="https://img.shields.io/badge/RESUME-View-green?style=for-the-badge&logo=adobeacrobatreader"/></a>
+  <a href="https://github.com/Luis-Betancourt93/Luis-Betancourt93/blob/main/Luis_Betancourt_IT_Support_Resume.pdf"><img src="https://img.shields.io/badge/RESUME-View-green?style=for-the-badge&logo=adobeacrobatreader"/></a>
 </p>
  
 ## 👋 Hello, I'm Luis!
@@ -18,7 +18,7 @@ I've spent my career figuring out why things don't work. I started in automotive
 - 🔧 Hands-on background: solar installation & inspection, electrical troubleshooting, automotive diagnostics
 - 🗣️ Bilingual: **English / Spanish**
 - 💻 Self-taught in JavaScript, Git and Playwright automated testing
-- 📄 [View my resume](Luis_Betancourt_IT_Support.pdf)
+- 📄 [View my resume](Luis_Betancourt_IT_Support_Resume.pdf)
 - 🌐 [Check out my portfolio](https://luis-betancourt.netlify.app)
 ---
  
